@@ -1,5 +1,4 @@
-# Graduation-Opportunities-Platform
-Developed a web-based platform that helps graduates discover training opportunities and filter them based on the skills they aim to acquire and develop.
+
 # GradStart – Graduate Training Opportunities Platform
 
 ## 1. Project Overview
