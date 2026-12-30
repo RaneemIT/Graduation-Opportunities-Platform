@@ -193,7 +193,7 @@ The system was developed and tested locally and has not been deployed online.
 ![Homepage](home-page.png)
 
 ### Login
-![Login](log-in.png)
+![Login](login-page.png)
 
 ### Admin Dashboard
 ![Admin Dashboard](admin-dashbroard.png)
