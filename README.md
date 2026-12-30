@@ -190,10 +190,10 @@ The system was developed and tested locally and has not been deployed online.
 ## Screenshots
 
 ### Homepage
-![Homepage](home page.png)
+![Homepage](home-page.png)
 
 ### Login
-![Login](log in.png)
+![Login](log-in.png)
 
 ### Admin Dashboard
 ![Admin Dashboard](admin-dashbroard.png)
