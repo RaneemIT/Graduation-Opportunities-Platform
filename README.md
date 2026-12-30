@@ -1,6 +1,7 @@
 
 # GradStart – Graduate Training Opportunities Platform
 
+
 ## 1. Project Overview
 
 GradStart is a web-based platform designed to help fresh graduates find suitable training opportunities from different companies in one organized place.
@@ -184,3 +185,15 @@ To run GradStart locally:
 Academic project developed as part of the IT 320 Software Product Release course at King Saud University.
 
 The system was developed and tested locally and has not been deployed online.
+
+
+## Screenshots
+
+### Homepage
+![Homepage](screenshots/homepage.png)
+
+### Login
+![Login](screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
