@@ -182,7 +182,7 @@ To run GradStart locally:
 
 ## 13. Project Status
 
-Academic project developed as part of the IT 320 Software Product Release course at King Saud University.
+This project was collaboratively developed by a team of students as part of the IT320 course at King Saud University.
 
 The system was developed and tested locally and has not been deployed online.
 
