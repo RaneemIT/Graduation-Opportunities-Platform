@@ -196,4 +196,4 @@ The system was developed and tested locally and has not been deployed online.
 ![Login](login.png)
 
 ### Admin Dashboard
-![Admin Dashboard](admin-dashboard.png)
+![Admin Dashboard](admin-dashbroard.png)
